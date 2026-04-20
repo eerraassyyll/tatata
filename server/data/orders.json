@@ -1,0 +1,40 @@
+[
+  {
+    "id": "ORD-1776683728320",
+    "userId": 1776683713556,
+    "items": [
+      {
+        "id": 1,
+        "title": "Домашний круассан",
+        "price": 150,
+        "description": "Свежевыпеченный круассан на сливочном масле. Хрустящий снаружи, нежный внутри.",
+        "category": "Выпечка",
+        "image": "https://via.placeholder.com/200?text=Croissant",
+        "rating": 4.8,
+        "reviews": 42,
+        "quantity": 1
+      },
+      {
+        "id": 3,
+        "title": "Ванильный капкейк с кремом",
+        "price": 180,
+        "description": "Нежный капкейк с ванильным кремом и украшением из сахара.",
+        "category": "Выпечка",
+        "image": "https://via.placeholder.com/200?text=Cupcake",
+        "rating": 4.7,
+        "reviews": 35,
+        "quantity": 2
+      }
+    ],
+    "totalPrice": 510,
+    "customerInfo": {
+      "name": "era",
+      "email": "era@gmail.com",
+      "phone": "+77777777777",
+      "address": "12313123asdasdsa"
+    },
+    "status": "pending",
+    "createdAt": "2026-04-20T11:15:28.320Z",
+    "updatedAt": "2026-04-20T11:15:28.320Z"
+  }
+]

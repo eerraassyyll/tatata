@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "Домашний круассан",
+    "price": 150,
+    "description": "Свежевыпеченный круассан на сливочном масле. Хрустящий снаружи, нежный внутри.",
+    "category": "Выпечка",
+    "image": "https://avatars.mds.yandex.net/i?id=6bf552e41acc74ae1ad65e01f8fdb0d06a79b169-4396877-images-thumbs&n=13",
+    "rating": 4.8,
+    "reviews": 42
+  },
+  {
+    "id": 2,
+    "title": "Черничный чизкейк",
+    "price": 320,
+    "description": "Нежный творожный слой с натуральной черникой. Идеально для чая!",
+    "category": "Десерты",
+    "image": "https://avatars.mds.yandex.net/i?id=7589c4eb50b630f437d400b1e2676234e1eb2e22-4538910-images-thumbs&n=13",
+    "rating": 4.9,
+    "reviews": 58
+  },
+  {
+    "id": 3,
+    "title": "Ванильный капкейк с кремом",
+    "price": 180,
+    "description": "Нежный капкейк с ванильным кремом и украшением из сахара.",
+    "category": "Выпечка",
+    "image": "https://avatars.mds.yandex.net/i?id=c88502881094550a87c0f68501783fbf7d91e7b7-5722855-images-thumbs&n=13",
+    "rating": 4.7,
+    "reviews": 35
+  },
+  {
+    "id": 4,
+    "title": "Домашняя пицца Маргарита",
+    "price": 280,
+    "description": "Тонкое тесто, свежий помидор, моцарелла и базилик. Горячая!",
+    "category": "Горячие блюда",
+    "image": "https://avatars.mds.yandex.net/i?id=3bfa348791c9806bddb05d831a169038c7d70a2a-4467645-images-thumbs&n=13",
+    "rating": 4.6,
+    "reviews": 28
+  },
+  {
+    "id": 5,
+    "title": "Французский багет",
+    "price": 95,
+    "description": "Классический французский хлеб с хрустящей корочкой.",
+    "category": "Выпечка",
+    "image": "https://avatars.mds.yandex.net/i?id=759b17973132e55c62bfaee4b4b136a3f820249f-6275626-images-thumbs&n=13",
+    "rating": 4.5,
+    "reviews": 19
+  },
+  {
+    "id": 6,
+    "title": "Шоколадный мусс",
+    "price": 220,
+    "description": "Воздушный шоколадный мусс с какао-крошкой на вершине.",
+    "category": "Десерты",
+    "image": "https://avatars.mds.yandex.net/i?id=28b712b60c2e76eb77720360c01c2aa2d0c20ee1-10274729-images-thumbs&n=13",
+    "rating": 4.9,
+    "reviews": 41
+  },
+  {
+    "id": 7,
+    "title": "Домашняя лазанья",
+    "price": 350,
+    "description": "Слоеная лазанья с мясным соусом и рикоттой. Горячее готовое блюдо.",
+    "category": "Горячие блюда",
+    "image": "https://avatars.mds.yandex.net/i?id=22ee159a59713684d4815701deeae70039997155-10766871-images-thumbs&n=13",
+    "rating": 4.8,
+    "reviews": 33
+  },
+  {
+    "id": 8,
+    "title": "Клубничный торт",
+    "price": 450,
+    "description": "Многослойный торт со сливочным кремом и свежей клубникой.",
+    "category": "Десерты",
+    "image": "https://avatars.mds.yandex.net/i?id=9c65390d6d7eca3ff6b8ecf118b91cdd76c759cc-12605172-images-thumbs&n=13",
+    "rating": 5,
+    "reviews": 67
+  },
+  {
+    "id": 9,
+    "title": "Печенье с шоколадом",
+    "price": 120,
+    "description": "Хрустящее печенье с кусочками черного шоколада. Упаковка 10 шт.",
+    "category": "Выпечка",
+    "image": "https://avatars.mds.yandex.net/i?id=fa3b6cdf3d7805052fec09c7c6ae15b0171b9bb4-8498339-images-thumbs&n=13",
+    "rating": 4.7,
+    "reviews": 52
+  },
+  {
+    "id": 10,
+    "title": "Цыпленок в чесночном соусе",
+    "price": 320,
+    "description": "Сочный цыпленок под сливочным чесночным соусом. Подается горячим.",
+    "category": "Горячие блюда",
+    "image": "https://avatars.mds.yandex.net/i?id=848bfe13592cd22afdc285a6117367de1126ed99-5888121-images-thumbs&n=13",
+    "rating": 4.6,
+    "reviews": 24
+  },
+  {
+    "id": 11,
+    "title": "??????????? ???????? ?????",
+    "price": 150,
+    "description": "???????? ????????",
+    "category": "????",
+    "image": "https://example.com/image.jpg",
+    "rating": 0,
+    "reviews": 0
+  }
+]
